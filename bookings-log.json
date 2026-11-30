@@ -730,5 +730,53 @@
     "slot": "09:10",
     "result": "booked",
     "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
+  },
+  {
+    "time": "2026-12-01T08:11:50+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles C1-2",
+    "date": "2026-12-08",
+    "slot": "19:30",
+    "result": "failed",
+    "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - not found in My Bookings after 65s of checking"
+  },
+  {
+    "time": "2026-12-01T08:07:03+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "Sculpt Booty Band Class",
+    "date": "2026-12-08",
+    "slot": "08:30",
+    "result": "failed",
+    "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; HTTP 500 POST /MakeBooking: An error has occurred. - not found in My Bookings after 65s of checking"
+  },
+  {
+    "time": "2026-12-01T08:13:26+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles C1-2",
+    "date": "2026-12-08",
+    "slot": "19:30",
+    "result": "already",
+    "message": "found in My Bookings"
+  },
+  {
+    "time": "2026-12-01T08:12:58+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "Sculpt Booty Band Class",
+    "date": "2026-12-08",
+    "slot": "08:30",
+    "result": "booked",
+    "message": ""
   }
 ]
