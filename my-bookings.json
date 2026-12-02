@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:16:01+11:00",
+  "updated": "2026-12-03T08:17:51+11:00",
   "bookings": [
     {
       "bookingID": 21084042,
@@ -50,6 +50,17 @@
       "displayDate": "Tuesday 8 December",
       "displayTime": "8:30 AM",
       "className": "Body Bar",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 20963281,
+      "displayDate": "Thursday 10 December",
+      "displayTime": "9:30 AM",
+      "className": "BodyPump®",
       "duration": "55 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
