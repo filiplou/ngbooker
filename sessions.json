@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:35:57+11:00",
+  "updated": "2026-12-04T07:55:57+11:00",
   "availableDates": [
     "2026-12-05",
     "2026-12-06",
@@ -455,7 +455,7 @@
         "timeDisplayString": "8:00 AM",
         "instructorName": "Josh",
         "duration": 45,
-        "spacesAvailable": 13,
+        "spacesAvailable": 12,
         "spacesAvailableString": "More than 10",
         "spacesAvailableDetailString": "More than 10 spaces available",
         "bookButtonDisplayString": "Book",
@@ -3183,7 +3183,7 @@
         "timeDisplayString": "6:30 PM",
         "instructorName": "Tomas Urtubey",
         "duration": 60,
-        "spacesAvailable": -5,
+        "spacesAvailable": -6,
         "spacesAvailableString": "Waiting List",
         "spacesAvailableDetailString": "CLASS IS FULLY BOOKED",
         "bookButtonDisplayString": "Book into waiting list",
@@ -3338,7 +3338,7 @@
         "timeDisplayString": "6:30 PM",
         "instructorName": "Tomas Urtubey",
         "duration": 60,
-        "spacesAvailable": -5,
+        "spacesAvailable": -6,
         "spacesAvailableString": "Waiting List",
         "spacesAvailableDetailString": "CLASS IS FULLY BOOKED",
         "bookButtonDisplayString": "Book into waiting list",
