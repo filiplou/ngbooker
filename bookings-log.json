@@ -802,5 +802,53 @@
     "slot": "19:30",
     "result": "not-published",
     "message": "could not read the club timetable before the polling deadline (last error: Request timed out: /AvailableTennisProgramsforDate)"
+  },
+  {
+    "time": "2026-12-06T08:14:04+11:00",
+    "mode": "scheduled",
+    "selectionId": "courts|Filip|Any court (30 min)|6|16:30",
+    "kind": "courts",
+    "who": "Filip",
+    "className": "Any court (30 min)",
+    "date": "2026-12-13",
+    "slot": "16:30",
+    "result": "not-published",
+    "message": "no court is available at 16:30 on 2026-12-13 (the site lists no 30-minute slots at that time)"
+  },
+  {
+    "time": "2026-12-06T08:14:04+11:00",
+    "mode": "scheduled",
+    "selectionId": "courts|Filip|Any court (30 min)|6|17:30",
+    "kind": "courts",
+    "who": "Filip",
+    "className": "Any court (30 min)",
+    "date": "2026-12-13",
+    "slot": "17:30",
+    "result": "not-published",
+    "message": "no court is available at 17:30 on 2026-12-13 (the site lists no 30-minute slots at that time)"
+  },
+  {
+    "time": "2026-12-06T08:14:04+11:00",
+    "mode": "scheduled",
+    "selectionId": "courts|Filip|Any court (30 min)|6|16:00",
+    "kind": "courts",
+    "who": "Filip",
+    "className": "Any court (30 min)",
+    "date": "2026-12-13",
+    "slot": "16:00",
+    "result": "not-published",
+    "message": "no court is available at 16:00 on 2026-12-13 (the site lists no 30-minute slots at that time)"
+  },
+  {
+    "time": "2026-12-06T08:14:04+11:00",
+    "mode": "scheduled",
+    "selectionId": "courts|Filip|Any court (30 min)|6|17:00",
+    "kind": "courts",
+    "who": "Filip",
+    "className": "Any court (30 min)",
+    "date": "2026-12-13",
+    "slot": "17:00",
+    "result": "not-published",
+    "message": "no court is available at 17:00 on 2026-12-13 (the site lists no 30-minute slots at that time)"
   }
 ]
