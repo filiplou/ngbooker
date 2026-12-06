@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:46:12+11:00",
+  "updated": "2026-12-07T08:11:40+11:00",
   "bookings": [
     {
       "bookingID": 21084042,
@@ -19,18 +19,29 @@
       "className": "BodyPump®",
       "duration": "55 mins",
       "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 20962939,
+      "displayDate": "Tuesday 8 December",
+      "displayTime": "9:00 AM",
+      "className": "Vinyasa Yoga - Studio 2",
+      "duration": "55 mins",
+      "canCancelBooking": true,
       "isOnWaitList": true,
       "firstName": null,
       "who": "Theresa"
     },
     {
-      "bookingID": 20962949,
+      "bookingID": 20962940,
       "displayDate": "Tuesday 8 December",
-      "displayTime": "8:30 AM",
-      "className": "Body Bar",
+      "displayTime": "10:00 AM",
+      "className": "Pilates",
       "duration": "55 mins",
       "canCancelBooking": true,
-      "isOnWaitList": false,
+      "isOnWaitList": true,
       "firstName": null,
       "who": "Theresa"
     },
@@ -51,6 +62,17 @@
       "displayTime": "9:30 AM",
       "className": "BodyPump®",
       "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 21125957,
+      "displayDate": "Monday 14 December",
+      "displayTime": "9:10 AM",
+      "className": "Sculpt Booty Band",
+      "duration": "45 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
       "firstName": null,
