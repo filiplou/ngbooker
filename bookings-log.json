@@ -850,5 +850,17 @@
     "slot": "17:00",
     "result": "not-published",
     "message": "no court is available at 17:00 on 2026-12-13 (the site lists no 30-minute slots at that time)"
+  },
+  {
+    "time": "2026-12-07T08:03:20+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|Sculpt Booty Band|0|09:10",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "Sculpt Booty Band",
+    "date": "2026-12-14",
+    "slot": "09:10",
+    "result": "booked",
+    "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
   }
 ]
