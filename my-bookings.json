@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:11:40+11:00",
+  "updated": "2026-12-07T12:56:05+11:00",
   "bookings": [
     {
       "bookingID": 21084042,
@@ -11,17 +11,6 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Filip"
-    },
-    {
-      "bookingID": 20977501,
-      "displayDate": "Monday 7 December",
-      "displayTime": "10:00 AM",
-      "className": "BodyPump®",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Theresa"
     },
     {
       "bookingID": 20962939,
