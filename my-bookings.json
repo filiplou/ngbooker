@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T08:13:42+11:00",
+  "updated": "2026-12-08T17:47:26+11:00",
   "bookings": [
     {
-      "bookingID": 21084042,
-      "displayDate": "Tuesday 8 December",
+      "bookingID": 21084194,
+      "displayDate": "Thursday 10 December",
       "displayTime": "7:30 PM",
-      "className": "Social Doubles C1-2 C1",
+      "className": "Social Doubles B2 C1-2 C1",
       "duration": "60 mins",
       "canCancelBooking": true,
-      "isOnWaitList": false,
+      "isOnWaitList": true,
       "firstName": null,
       "who": "Filip"
     },
@@ -22,17 +22,6 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Filip"
-    },
-    {
-      "bookingID": 20962939,
-      "displayDate": "Tuesday 8 December",
-      "displayTime": "9:00 AM",
-      "className": "Vinyasa Yoga - Studio 2",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": true,
-      "firstName": null,
-      "who": "Theresa"
     },
     {
       "bookingID": 20963248,
