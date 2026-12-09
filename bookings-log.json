@@ -886,5 +886,53 @@
     "slot": "08:30",
     "result": "not-published",
     "message": "'Sculpt Booty Band Class' is not on the timetable at 08:30 on 2026-12-15; at 08:30 there is: Body Bar"
+  },
+  {
+    "time": "2026-12-10T08:11:41+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles B2 C1-2|3|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles B2 C1-2",
+    "date": "2026-12-17",
+    "slot": "19:30",
+    "result": "failed",
+    "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - not found in My Bookings after 65s of checking"
+  },
+  {
+    "time": "2026-12-10T08:04:07+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|BodyPump®|3|09:30",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "BodyPump®",
+    "date": "2026-12-17",
+    "slot": "09:30",
+    "result": "booked",
+    "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
+  },
+  {
+    "time": "2026-12-10T08:14:44+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles B2 C1-2|3|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles B2 C1-2",
+    "date": "2026-12-17",
+    "slot": "19:30",
+    "result": "conflict",
+    "message": "could not check My Bookings first (Request timed out: /GetMemberBookings/2417120), booked anyway; availability check failed (Request timed out: /CheckAvailability), booked anyway; HTTP 403 POST /MakeBooking: You have another concurrent (at the same time) reservation. Please cancel your existing reservation and try again or choose a class with a different time.; probably the earlier attempt that timed out - checking My Bookings"
+  },
+  {
+    "time": "2026-12-10T08:16:08+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles B2 C1-2|3|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles B2 C1-2",
+    "date": "2026-12-17",
+    "slot": "19:30",
+    "result": "booked",
+    "message": "the booking request timed out and a retry was refused as a clash with it; confirmed in My Bookings"
   }
 ]
