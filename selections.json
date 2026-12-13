@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:20.800Z",
+  "updated": "2026-12-13T14:01:23.619Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -80,7 +80,8 @@
       "className": "Any court (30 min)",
       "time": "17:30",
       "weekday": 6,
-      "duration": 30
+      "duration": 30,
+      "paused": true
     },
     {
       "id": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
