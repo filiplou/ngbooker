@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:32.278Z",
+  "updated": "2026-12-13T14:01:35.782Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -93,7 +93,7 @@
       "time": "08:30",
       "weekday": 1,
       "activityID": "RE1TU0830AUG22A",
-      "paused": true
+      "paused": false
     }
   ]
 }
