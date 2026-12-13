@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:45.677Z",
+  "updated": "2026-12-13T14:01:49.163Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -9,7 +9,7 @@
       "time": "19:30",
       "weekday": 3,
       "activityID": "RT1WE1930JAN26",
-      "paused": true
+      "paused": false
     },
     {
       "id": "Social Doubles C1-2|1|19:30",
