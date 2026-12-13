@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:23.619Z",
+  "updated": "2026-12-13T14:01:29.660Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -37,7 +37,8 @@
       "className": "Sculpt Booty Band",
       "time": "09:10",
       "weekday": 0,
-      "activityID": "RE1MO0910JUN26"
+      "activityID": "RE1MO0910JUN26",
+      "paused": true
     },
     {
       "id": "courts|Filip|Any court (30 min)|6|16:00",
