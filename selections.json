@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:37.751Z",
+  "updated": "2026-12-13T14:01:40.704Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -82,7 +82,7 @@
       "time": "17:30",
       "weekday": 6,
       "duration": 30,
-      "paused": true
+      "paused": false
     },
     {
       "id": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
