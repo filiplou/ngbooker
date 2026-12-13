@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:42.756Z",
+  "updated": "2026-12-13T14:01:45.677Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -49,7 +49,7 @@
       "time": "16:00",
       "weekday": 6,
       "duration": 30,
-      "paused": true
+      "paused": false
     },
     {
       "id": "courts|Filip|Any court (30 min)|6|16:30",
