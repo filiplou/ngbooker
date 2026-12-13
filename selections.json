@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:29.660Z",
+  "updated": "2026-12-13T14:01:32.278Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -92,7 +92,8 @@
       "className": "Sculpt Booty Band Class",
       "time": "08:30",
       "weekday": 1,
-      "activityID": "RE1TU0830AUG22A"
+      "activityID": "RE1TU0830AUG22A",
+      "paused": true
     }
   ]
 }
