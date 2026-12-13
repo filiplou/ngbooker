@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:01:49.163Z",
+  "updated": "2026-12-13T14:01:50.999Z",
   "allPaused": false,
   "releaseTime": "08:01",
   "selections": [
@@ -17,7 +17,7 @@
       "time": "19:30",
       "weekday": 1,
       "activityID": "RT1TU1930JAN26",
-      "paused": true
+      "paused": false
     },
     {
       "id": "groupex|Theresa|BodyPump®|3|09:30",
