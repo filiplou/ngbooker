@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:00:35+11:00",
+  "updated": "2026-12-15T07:56:09+11:00",
   "bookings": [
     {
       "bookingID": 21084043,
@@ -72,6 +72,39 @@
       "displayDate": "Thursday 17 December",
       "displayTime": "9:30 AM",
       "className": "BodyPump®",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 21087691,
+      "displayDate": "Friday 18 December",
+      "displayTime": "8:30 AM",
+      "className": "Christmas Tabata",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 21125958,
+      "displayDate": "Monday 21 December",
+      "displayTime": "9:10 AM",
+      "className": "Sculpt Booty Band",
+      "duration": "45 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 21153679,
+      "displayDate": "Monday 21 December",
+      "displayTime": "10:00 AM",
+      "className": "Cycle Tabata",
       "duration": "55 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
