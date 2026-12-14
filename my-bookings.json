@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:23:21+11:00",
+  "updated": "2026-12-14T20:00:35+11:00",
   "bookings": [
     {
       "bookingID": 21084043,
@@ -24,26 +24,26 @@
       "who": "Filip"
     },
     {
-      "bookingID": 21125957,
-      "displayDate": "Monday 14 December",
-      "displayTime": "9:10 AM",
-      "className": "Sculpt Booty Band",
-      "duration": "45 mins",
+      "bookingID": 20964200,
+      "displayDate": "Tuesday 15 December",
+      "displayTime": "8:30 AM",
+      "className": "Sculpt Band",
+      "duration": "55 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
       "firstName": null,
-      "who": "Theresa"
+      "who": "Annika"
     },
     {
-      "bookingID": 20977502,
-      "displayDate": "Monday 14 December",
-      "displayTime": "10:00 AM",
-      "className": "BodyPump®",
+      "bookingID": 20964200,
+      "displayDate": "Tuesday 15 December",
+      "displayTime": "8:30 AM",
+      "className": "Sculpt Band",
       "duration": "55 mins",
       "canCancelBooking": true,
-      "isOnWaitList": true,
+      "isOnWaitList": false,
       "firstName": null,
-      "who": "Theresa"
+      "who": "Chantal"
     },
     {
       "bookingID": 20964200,
