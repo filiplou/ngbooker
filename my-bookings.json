@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-16T20:14:26+11:00",
+  "updated": "2026-12-17T08:18:16+11:00",
   "bookings": [
-    {
-      "bookingID": 21084044,
-      "displayDate": "Tuesday 22 December",
-      "displayTime": "7:30 PM",
-      "className": "Social Doubles C1-2 C1",
-      "duration": "60 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Filip"
-    },
     {
       "bookingID": 20964505,
       "displayDate": "Thursday 17 December",
