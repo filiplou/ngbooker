@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:56:02+11:00",
+  "updated": "2026-12-16T20:14:26+11:00",
   "bookings": [
     {
       "bookingID": 21084044,
@@ -62,6 +62,50 @@
       "displayTime": "10:00 AM",
       "className": "Cycle Tabata",
       "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 20965178,
+      "displayDate": "Tuesday 22 December",
+      "displayTime": "8:30 AM",
+      "className": "Sculpt Band",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": true,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 20965179,
+      "displayDate": "Tuesday 22 December",
+      "displayTime": "9:30 AM",
+      "className": "Strength And Conditioning",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 21089426,
+      "displayDate": "Wednesday 23 December",
+      "displayTime": "8:30 AM",
+      "className": "Cycle/tabata",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
+    },
+    {
+      "bookingID": 21153681,
+      "displayDate": "Wednesday 23 December",
+      "displayTime": "9:30 AM",
+      "className": "Sculpt Band",
+      "duration": "45 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
       "firstName": null,
