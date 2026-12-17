@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:56:31+11:00",
+  "updated": "2026-12-18T10:41:28+11:00",
   "bookings": [
     {
       "bookingID": 21084044,
@@ -11,17 +11,6 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Filip"
-    },
-    {
-      "bookingID": 21087691,
-      "displayDate": "Friday 18 December",
-      "displayTime": "8:30 AM",
-      "className": "Christmas Tabata",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Theresa"
     },
     {
       "bookingID": 21125958,
