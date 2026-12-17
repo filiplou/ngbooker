@@ -1,27 +1,16 @@
 {
-  "updated": "2026-12-17T08:18:16+11:00",
+  "updated": "2026-12-17T12:27:53+11:00",
   "bookings": [
     {
-      "bookingID": 20964505,
-      "displayDate": "Thursday 17 December",
-      "displayTime": "8:30 AM",
-      "className": "Sculpt Booty Band",
-      "duration": "55 mins",
+      "bookingID": 21084044,
+      "displayDate": "Tuesday 22 December",
+      "displayTime": "7:30 PM",
+      "className": "Social Doubles C1-2 C1",
+      "duration": "60 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
       "firstName": null,
-      "who": "Theresa"
-    },
-    {
-      "bookingID": 20964538,
-      "displayDate": "Thursday 17 December",
-      "displayTime": "9:30 AM",
-      "className": "BodyPump®",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Theresa"
+      "who": "Filip"
     },
     {
       "bookingID": 21087691,
