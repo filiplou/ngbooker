@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:27:53+11:00",
+  "updated": "2026-12-18T07:56:31+11:00",
   "bookings": [
     {
       "bookingID": 21084044,
@@ -29,17 +29,6 @@
       "displayTime": "9:10 AM",
       "className": "Sculpt Booty Band",
       "duration": "45 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Theresa"
-    },
-    {
-      "bookingID": 21153679,
-      "displayDate": "Monday 21 December",
-      "displayTime": "10:00 AM",
-      "className": "Cycle Tabata",
-      "duration": "55 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
       "firstName": null,
