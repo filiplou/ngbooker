@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:41:28+11:00",
+  "updated": "2026-12-19T07:56:44+11:00",
   "bookings": [
     {
       "bookingID": 21084044,
@@ -11,6 +11,28 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Filip"
+    },
+    {
+      "bookingID": 20964828,
+      "displayDate": "Saturday 19 December",
+      "displayTime": "8:15 AM",
+      "className": "Pilates",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": true,
+      "firstName": null,
+      "who": "Chantal"
+    },
+    {
+      "bookingID": 20965372,
+      "displayDate": "Wednesday 23 December",
+      "displayTime": "6:30 PM",
+      "className": "Pilates",
+      "duration": "55 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Chantal"
     },
     {
       "bookingID": 21125958,
