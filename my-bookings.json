@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:45:59+11:00",
+  "updated": "2026-12-20T08:05:44+11:00",
   "bookings": [
     {
       "bookingID": 21084044,
@@ -7,6 +7,17 @@
       "displayTime": "7:30 PM",
       "className": "Social Doubles C1-2 C1",
       "duration": "60 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Filip"
+    },
+    {
+      "bookingID": 21157613,
+      "displayDate": "Sunday 27 December",
+      "displayTime": "4:30 PM",
+      "className": "Tennis Court Hire 0.5 Hr C3",
+      "duration": "30 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
       "firstName": null,
