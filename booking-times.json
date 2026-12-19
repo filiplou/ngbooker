@@ -1,14 +1,5 @@
 [
   {
-    "time": "2026-11-17T08:15:25+11:00",
-    "who": "Filip",
-    "className": "Social Doubles C1-2",
-    "date": "2026-11-24",
-    "slot": "19:30",
-    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
-    "mode": "scheduled"
-  },
-  {
     "time": "2026-11-23T08:03:10+11:00",
     "who": "Theresa",
     "className": "Sculpt Booty Band",
@@ -87,6 +78,15 @@
     "date": "2026-12-17",
     "slot": "19:30",
     "selectionId": "racquet|Filip|Social Doubles B2 C1-2|3|19:30",
+    "mode": "scheduled"
+  },
+  {
+    "time": "2026-12-20T08:03:44+11:00",
+    "who": "Filip",
+    "className": "Any court (30 min)",
+    "date": "2026-12-27",
+    "slot": "16:30",
+    "selectionId": "courts|Filip|Any court (30 min)|6|16:30",
     "mode": "scheduled"
   }
 ]
