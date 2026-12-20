@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-20T10:11:32+11:00",
+  "updated": "2026-12-21T08:16:46+11:00",
   "bookings": [
-    {
-      "bookingID": 21084044,
-      "displayDate": "Tuesday 22 December",
-      "displayTime": "7:30 PM",
-      "className": "Social Doubles C1-2 C1",
-      "duration": "60 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Filip"
-    },
-    {
-      "bookingID": 21157613,
-      "displayDate": "Sunday 27 December",
-      "displayTime": "4:30 PM",
-      "className": "Tennis Court Hire 0.5 Hr C3",
-      "duration": "30 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Filip"
-    },
     {
       "bookingID": 20965372,
       "displayDate": "Wednesday 23 December",
@@ -50,17 +28,6 @@
       "displayDate": "Tuesday 22 December",
       "displayTime": "8:30 AM",
       "className": "Sculpt Band",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": true,
-      "firstName": null,
-      "who": "Theresa"
-    },
-    {
-      "bookingID": 20965179,
-      "displayDate": "Tuesday 22 December",
-      "displayTime": "9:30 AM",
-      "className": "Strength And Conditioning",
       "duration": "55 mins",
       "canCancelBooking": true,
       "isOnWaitList": false,
