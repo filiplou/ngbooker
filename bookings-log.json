@@ -982,5 +982,29 @@
     "slot": "09:10",
     "result": "not-published",
     "message": "'Sculpt Booty Band' is not on the timetable at 09:10 on 2026-12-28; nothing else runs at 09:10 (5 sessions that day)"
+  },
+  {
+    "time": "2026-12-22T08:20:45+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles C1-2",
+    "date": "2026-12-29",
+    "slot": "19:30",
+    "result": "booked",
+    "message": "could not check My Bookings first (Request timed out: /GetMemberBookings/2417120), booked anyway; availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
+  },
+  {
+    "time": "2026-12-22T08:20:45+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "Sculpt Booty Band Class",
+    "date": "2026-12-29",
+    "slot": "08:30",
+    "result": "not-published",
+    "message": "'Sculpt Booty Band Class' is not on the timetable at 08:30 on 2026-12-29; nothing else runs at 08:30 (13 sessions that day)"
   }
 ]

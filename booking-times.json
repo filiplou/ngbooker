@@ -88,5 +88,14 @@
     "slot": "16:30",
     "selectionId": "courts|Filip|Any court (30 min)|6|16:30",
     "mode": "scheduled"
+  },
+  {
+    "time": "2026-12-22T08:20:45+11:00",
+    "who": "Filip",
+    "className": "Social Doubles C1-2",
+    "date": "2026-12-29",
+    "slot": "19:30",
+    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
+    "mode": "scheduled"
   }
 ]
