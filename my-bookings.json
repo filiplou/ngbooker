@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:23:37+11:00",
+  "updated": "2026-12-22T13:13:07+11:00",
   "bookings": [
     {
       "bookingID": 21084044,
@@ -44,17 +44,6 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Chantal"
-    },
-    {
-      "bookingID": 20965178,
-      "displayDate": "Tuesday 22 December",
-      "displayTime": "8:30 AM",
-      "className": "Sculpt Band",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Theresa"
     },
     {
       "bookingID": 21089426,
