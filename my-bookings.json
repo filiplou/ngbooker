@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:56:15+11:00",
+  "updated": "2026-12-23T11:34:08+11:00",
   "bookings": [
     {
       "bookingID": 21157613,
@@ -33,17 +33,6 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Chantal"
-    },
-    {
-      "bookingID": 21089426,
-      "displayDate": "Wednesday 23 December",
-      "displayTime": "8:30 AM",
-      "className": "Cycle/tabata",
-      "duration": "55 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Theresa"
     }
   ]
 }
