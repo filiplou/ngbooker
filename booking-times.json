@@ -1,32 +1,5 @@
 [
   {
-    "time": "2026-11-23T08:03:10+11:00",
-    "who": "Theresa",
-    "className": "Sculpt Booty Band",
-    "date": "2026-11-30",
-    "slot": "09:10",
-    "selectionId": "groupex|Theresa|Sculpt Booty Band|0|09:10",
-    "mode": "scheduled"
-  },
-  {
-    "time": "2026-11-24T08:04:43+11:00",
-    "who": "Theresa",
-    "className": "Sculpt Booty Band Class",
-    "date": "2026-12-01",
-    "slot": "08:30",
-    "selectionId": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
-    "mode": "scheduled"
-  },
-  {
-    "time": "2026-11-24T08:01:34+11:00",
-    "who": "Filip",
-    "className": "Social Doubles C1-2",
-    "date": "2026-12-01",
-    "slot": "19:30",
-    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
-    "mode": "scheduled"
-  },
-  {
     "time": "2026-11-30T08:04:47+11:00",
     "who": "Theresa",
     "className": "Sculpt Booty Band",

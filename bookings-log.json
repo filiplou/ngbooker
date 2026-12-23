@@ -1006,5 +1006,29 @@
     "slot": "08:30",
     "result": "not-published",
     "message": "'Sculpt Booty Band Class' is not on the timetable at 08:30 on 2026-12-29; nothing else runs at 08:30 (13 sessions that day)"
+  },
+  {
+    "time": "2026-12-24T08:13:05+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|BodyPump®|3|09:30",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "BodyPump®",
+    "date": "2026-12-31",
+    "slot": "09:30",
+    "result": "not-published",
+    "message": "'BodyPump®' is not on the timetable at 09:30 on 2026-12-31; at 09:30 there is: Aqua Swim"
+  },
+  {
+    "time": "2026-12-24T08:13:05+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles B2 C1-2|3|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles B2 C1-2",
+    "date": "2026-12-31",
+    "slot": "19:30",
+    "result": "not-published",
+    "message": "'Social Doubles B2 C1-2' is not on the timetable at 19:30 on 2026-12-31; it runs at 10:30 instead; nothing else runs at 19:30 (2 sessions that day)"
   }
 ]
