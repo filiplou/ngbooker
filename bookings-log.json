@@ -1042,5 +1042,17 @@
     "slot": "17:30",
     "result": "booked",
     "message": ""
+  },
+  {
+    "time": "2026-12-28T08:20:20+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|Sculpt Booty Band|0|09:10",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "Sculpt Booty Band",
+    "date": "2027-01-04",
+    "slot": "09:10",
+    "result": "booked",
+    "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
   }
 ]
