@@ -1054,5 +1054,29 @@
     "slot": "09:10",
     "result": "booked",
     "message": "availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
+  },
+  {
+    "time": "2026-12-29T08:12:23+11:00",
+    "mode": "scheduled",
+    "selectionId": "groupex|Theresa|Sculpt Booty Band Class|1|08:30",
+    "kind": "groupex",
+    "who": "Theresa",
+    "className": "Sculpt Booty Band Class",
+    "date": "2027-01-05",
+    "slot": "08:30",
+    "result": "booked",
+    "message": "'Sculpt Booty Band Class' is not on the timetable; booked 'Sculpt Band' at the same time instead (renamed?); availability check failed (Request timed out: /CheckAvailability), booked anyway; Request timed out: /MakeBooking - but the booking was found in My Bookings"
+  },
+  {
+    "time": "2026-12-29T08:14:22+11:00",
+    "mode": "scheduled",
+    "selectionId": "racquet|Filip|Social Doubles C1-2|1|19:30",
+    "kind": "racquet",
+    "who": "Filip",
+    "className": "Social Doubles C1-2",
+    "date": "2027-01-05",
+    "slot": "19:30",
+    "result": "not-published",
+    "message": "could not read the club timetable before the polling deadline (last error: Request timed out: /AvailableTennisProgramsforDate)"
   }
 ]
