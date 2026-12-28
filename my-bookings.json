@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-27T10:46:45+11:00",
+  "updated": "2026-12-28T11:01:47+11:00",
   "bookings": [
-    {
-      "bookingID": 21157613,
-      "displayDate": "Sunday 27 December",
-      "displayTime": "4:30 PM",
-      "className": "Tennis Court Hire 0.5 Hr C3",
-      "duration": "30 mins",
-      "canCancelBooking": true,
-      "isOnWaitList": false,
-      "firstName": null,
-      "who": "Filip"
-    },
     {
       "bookingID": 21084045,
       "displayDate": "Tuesday 29 December",
@@ -33,6 +22,17 @@
       "isOnWaitList": false,
       "firstName": null,
       "who": "Filip"
+    },
+    {
+      "bookingID": 21125960,
+      "displayDate": "Monday 4 January",
+      "displayTime": "9:10 AM",
+      "className": "Sculpt Booty Band",
+      "duration": "45 mins",
+      "canCancelBooking": true,
+      "isOnWaitList": false,
+      "firstName": null,
+      "who": "Theresa"
     }
   ]
 }
